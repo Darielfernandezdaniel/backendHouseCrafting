@@ -1,0 +1,29 @@
+# Excluir imágenes (consumo de ancho de banda innecesario)
+Disallow: /images/
+Disallow: /public/images/
+Disallow: /*.jpg$
+Disallow: /*.jpeg$
+Disallow: /*.png$
+Disallow: /*.gif$
+Disallow: /*.webp$
+Disallow: /*.svg$
+
+Disallow: /assets/
+Disallow: /static/
+Disallow: /*.css$
+Disallow: /*.js$
+Disallow: /*.json$
+
+Disallow: /api/docs/
+Disallow: /swagger/
+
+Disallow: /send-contact-data/send
+
+# Sitemap 
+http://localhost:3000/sitemap.xml
+
+User-agent: *
+Disallow: /assets/
+
+Crawl-delay: 1
+
